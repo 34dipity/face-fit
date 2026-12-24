@@ -1,9 +1,9 @@
 site_name: face-fit
 site_description: Auto-fit a photo into an ID-photo composition
 site_author: P4suta
-site_url: https://p4suta.github.io/face-fit/
-repo_url: https://github.com/P4suta/face-fit
-repo_name: P4suta/face-fit
+site_url: https://34dipity.github.io/face-fit/
+repo_url: https://github.com/34dipity/face-fit
+repo_name: 34dipity/face-fit
 copyright: Copyright &copy; 2026 P4suta
 
 theme:
