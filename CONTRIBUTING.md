@@ -5,12 +5,11 @@ requests are welcome.
 
 ## Development setup
 
-Tooling is pinned in [`mise.toml`](https://github.com/P4suta/face-fit/blob/main/mise.toml)
-and driven through a [`justfile`](https://github.com/P4suta/face-fit/blob/main/justfile).
+Tooling is pinned in [`mise.toml`](https://github.com/34dipity/face-fit/blob/main/mise.toml) and driven through a [`justfile`](https://github.com/34dipity/face-fit/blob/main/justfile).
 [uv](https://docs.astral.sh/uv/) manages the Python deps.
 
 ```sh
-git clone https://github.com/P4suta/face-fit.git
+git clone https://github.com/34dipity/face-fit.git
 cd face-fit
 mise install      # provision uv / just / lefthook / typos / committed / taplo / actionlint
 just setup        # uv sync --all-groups + lefthook install (git hooks)
@@ -57,19 +56,14 @@ then), and merging the Release PR tags `vX.Y.Z`.
 
 ## Architecture decisions
 
-Significant choices are recorded as
-[ADRs](https://github.com/P4suta/face-fit/blob/main/docs/ADR_INDEX.md) (MADR
-format). Add one when a change is architecturally significant.
+Significant choices are recorded as [ADRs](https://github.com/34dipity/face-fit/blob/main/docs/ADR_INDEX.md) (MADR format).
+Add one when a change is architecturally significant.
 
 ## Design principles
 
-- Perform **geometric edits only**; no skin or color retouching (the ID-photo
-  requirements forbid edits that obscure identity — see
-  [ADR-0002](https://github.com/P4suta/face-fit/blob/main/docs/adr/0002-geometric-edits-only.md)).
+- Perform **geometric edits only**; no skin or color retouching (the ID-photo requirements forbid edits that obscure identity — see [ADR-0002](https://github.com/34dipity/face-fit/blob/main/docs/adr/0002-geometric-edits-only.md)).
 - Keep the composition math (`compose.py`) a dependency-free **pure function**.
 
 ## License
 
-By contributing, you agree that your contributions are licensed under the
-[Apache-2.0 License](https://github.com/P4suta/face-fit/blob/main/LICENSE)
-(inbound = outbound).
+By contributing, you agree that your contributions are licensed under the [Apache-2.0 License](https://github.com/34dipity/face-fit/blob/main/LICENSE) (inbound = outbound).

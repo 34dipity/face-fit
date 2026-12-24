@@ -5,7 +5,7 @@
 [uv](https://docs.astral.sh/uv/) is used.
 
 ```sh
-git clone https://github.com/P4suta/face-fit.git
+git clone https://github.com/34dipity/face-fit.git
 cd face-fit
 uv sync
 ```
