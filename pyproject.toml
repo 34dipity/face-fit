@@ -41,11 +41,11 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/P4suta/face-fit"
-Repository = "https://github.com/P4suta/face-fit"
-Issues = "https://github.com/P4suta/face-fit/issues"
-Documentation = "https://p4suta.github.io/face-fit/"
-Changelog = "https://github.com/P4suta/face-fit/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/34dipity/face-fit"
+Repository = "https://github.com/34dipity/face-fit"
+Issues = "https://github.com/34dipity/face-fit/issues"
+Documentation = "https://34dipity.github.io/face-fit/"
+Changelog = "https://github.com/34dipity/face-fit/blob/main/CHANGELOG.md"
 
 [project.scripts]
 face-fit = "face_fit.cli:app"

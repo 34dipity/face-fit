@@ -7,7 +7,7 @@ doppler_automation_app: release_please
 The release App credentials use Doppler's [native GitHub synchronization](https://docs.doppler.com/docs/github-actions).
 The [delivery decision](adr/sync-release-app-credentials-to-the-protected-environment.md) governs the cutover.
 Canonical values remain in Doppler, and a purpose-specific config references the automation fields.
-The [manifest](https://github.com/P4suta/face-fit/blob/main/automation/release-app-sync.toml) selects the repository, environment, and field mapping.
+The [manifest](https://github.com/34dipity/face-fit/blob/main/automation/release-app-sync.toml) selects the repository, environment, and field mapping.
 
 The release-please environment admits main and prevents administrator bypass.
 RELEASE_PLEASE_CLIENT_ID references GITHUB_APP_CLIENT_ID, and RELEASE_PLEASE_PRIVATE_KEY references GITHUB_APP_PRIVATE_KEY.
